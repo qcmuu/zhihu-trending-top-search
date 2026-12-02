@@ -24,19 +24,19 @@ Hourly archive of Zhihu search trends since 2020-11-24. Browse any day, or searc
 ## 今日热搜
 
 <!-- BEGIN -->
-<!-- 最后更新时间 Wed Dec 02 2026 02:37:48 GMT+0800 (China Standard Time) -->
-1. [女子救命药被跑腿放电梯遭男子偷走](https://www.zhihu.com/search?q=%E5%A5%B3%E5%AD%90%E6%95%91%E5%91%BD%E8%8D%AF%E8%A2%AB%E8%B7%91%E8%85%BF%E6%94%BE%E7%94%B5%E6%A2%AF%E9%81%AD%E7%94%B7%E5%AD%90%E5%81%B7%E8%B5%B0)
-1. [奈雪创始人夫妇被传资不抵税](https://www.zhihu.com/search?q=%E5%A5%88%E9%9B%AA%E5%88%9B%E5%A7%8B%E4%BA%BA%E5%A4%AB%E5%A6%87%E8%A2%AB%E4%BC%A0%E8%B5%84%E4%B8%8D%E6%8A%B5%E7%A8%8E)
-1. [国考多岗位无人报名](https://www.zhihu.com/search?q=%E5%9B%BD%E8%80%83%E5%A4%9A%E5%B2%97%E4%BD%8D%E6%97%A0%E4%BA%BA%E6%8A%A5%E5%90%8D)
-1. [U17中国男足2-4塞尔维亚](https://www.zhihu.com/search?q=U17%E4%B8%AD%E5%9B%BD%E7%94%B7%E8%B6%B32-4%E5%A1%9E%E5%B0%94%E7%BB%B4%E4%BA%9A)
-1. [DeepSeek开源昇腾推理代码](https://www.zhihu.com/search?q=DeepSeek%E5%BC%80%E6%BA%90%E6%98%87%E8%85%BE%E6%8E%A8%E7%90%86%E4%BB%A3%E7%A0%81)
-1. [2026年十大流行语发布](https://www.zhihu.com/search?q=2026%E5%B9%B4%E5%8D%81%E5%A4%A7%E6%B5%81%E8%A1%8C%E8%AF%AD%E5%8F%91%E5%B8%83)
-1. [曝追觅业务停摆近两月](https://www.zhihu.com/search?q=%E6%9B%9D%E8%BF%BD%E8%A7%85%E4%B8%9A%E5%8A%A1%E5%81%9C%E6%91%86%E8%BF%91%E4%B8%A4%E6%9C%88)
-1. [金正恩访华](https://www.zhihu.com/search?q=%E9%87%91%E6%AD%A3%E6%81%A9%E8%AE%BF%E5%8D%8E)
+<!-- 最后更新时间 Wed Dec 02 2026 23:25:47 GMT+0800 (China Standard Time) -->
+1. [股神巴菲特去世](https://www.zhihu.com/search?q=%E8%82%A1%E7%A5%9E%E5%B7%B4%E8%8F%B2%E7%89%B9%E5%8E%BB%E4%B8%96)
 1. [王兴称外卖行业已走到拐点](https://www.zhihu.com/search?q=%E7%8E%8B%E5%85%B4%E7%A7%B0%E5%A4%96%E5%8D%96%E8%A1%8C%E4%B8%9A%E5%B7%B2%E8%B5%B0%E5%88%B0%E6%8B%90%E7%82%B9)
+1. [多地要求校园周边禁售槟榔](https://www.zhihu.com/search?q=%E5%A4%9A%E5%9C%B0%E8%A6%81%E6%B1%82%E6%A0%A1%E5%9B%AD%E5%91%A8%E8%BE%B9%E7%A6%81%E5%94%AE%E6%A7%9F%E6%A6%94)
+1. [国考多岗位无人报名](https://www.zhihu.com/search?q=%E5%9B%BD%E8%80%83%E5%A4%9A%E5%B2%97%E4%BD%8D%E6%97%A0%E4%BA%BA%E6%8A%A5%E5%90%8D)
+1. [奈雪创始人夫妇被传资不抵税](https://www.zhihu.com/search?q=%E5%A5%88%E9%9B%AA%E5%88%9B%E5%A7%8B%E4%BA%BA%E5%A4%AB%E5%A6%87%E8%A2%AB%E4%BC%A0%E8%B5%84%E4%B8%8D%E6%8A%B5%E7%A8%8E)
+1. [杨毅硬刚篮协](https://www.zhihu.com/search?q=%E6%9D%A8%E6%AF%85%E7%A1%AC%E5%88%9A%E7%AF%AE%E5%8D%8F)
+1. [巴菲特每天喝5罐可乐](https://www.zhihu.com/search?q=%E5%B7%B4%E8%8F%B2%E7%89%B9%E6%AF%8F%E5%A4%A9%E5%96%9D5%E7%BD%90%E5%8F%AF%E4%B9%90)
+1. [曝红果短剧被约谈整改](https://www.zhihu.com/search?q=%E6%9B%9D%E7%BA%A2%E6%9E%9C%E7%9F%AD%E5%89%A7%E8%A2%AB%E7%BA%A6%E8%B0%88%E6%95%B4%E6%94%B9)
+1. [曝追觅业务停摆近两月](https://www.zhihu.com/search?q=%E6%9B%9D%E8%BF%BD%E8%A7%85%E4%B8%9A%E5%8A%A1%E5%81%9C%E6%91%86%E8%BF%91%E4%B8%A4%E6%9C%88)
 1. [贵州四川多地不雅地名改名](https://www.zhihu.com/search?q=%E8%B4%B5%E5%B7%9E%E5%9B%9B%E5%B7%9D%E5%A4%9A%E5%9C%B0%E4%B8%8D%E9%9B%85%E5%9C%B0%E5%90%8D%E6%94%B9%E5%90%8D)
-1. [王力宏与前妻李靓蕾再度闹上法院](https://www.zhihu.com/search?q=%E7%8E%8B%E5%8A%9B%E5%AE%8F%E4%B8%8E%E5%89%8D%E5%A6%BB%E6%9D%8E%E9%9D%93%E8%95%BE%E5%86%8D%E5%BA%A6%E9%97%B9%E4%B8%8A%E6%B3%95%E9%99%A2)
-1. [U17中国男足vs塞尔维亚](https://www.zhihu.com/search?q=U17%E4%B8%AD%E5%9B%BD%E7%94%B7%E8%B6%B3vs%E5%A1%9E%E5%B0%94%E7%BB%B4%E4%BA%9A)
+1. [DeepSeek开源昇腾推理代码](https://www.zhihu.com/search?q=DeepSeek%E5%BC%80%E6%BA%90%E6%98%87%E8%85%BE%E6%8E%A8%E7%90%86%E4%BB%A3%E7%A0%81)
+1. [大幅降低微短剧霸总重生等内容](https://www.zhihu.com/search?q=%E5%A4%A7%E5%B9%85%E9%99%8D%E4%BD%8E%E5%BE%AE%E7%9F%AD%E5%89%A7%E9%9C%B8%E6%80%BB%E9%87%8D%E7%94%9F%E7%AD%89%E5%86%85%E5%AE%B9)
 <!-- END -->
 
 按天的 Markdown 在 [archives](./archives)，机器可读的 JSON 在 [raw](./raw)。缺了哪些天写在 [archives/MISSING.md](./archives/MISSING.md)，目前大约 20 天，补不回来。
