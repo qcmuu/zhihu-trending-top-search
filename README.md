@@ -24,19 +24,19 @@ Hourly archive of Zhihu search trends since 2020-11-24. Browse any day, or searc
 ## 今日热搜
 
 <!-- BEGIN -->
-<!-- 最后更新时间 Wed Dec 02 2026 23:25:47 GMT+0800 (China Standard Time) -->
-1. [股神巴菲特去世](https://www.zhihu.com/search?q=%E8%82%A1%E7%A5%9E%E5%B7%B4%E8%8F%B2%E7%89%B9%E5%8E%BB%E4%B8%96)
-1. [王兴称外卖行业已走到拐点](https://www.zhihu.com/search?q=%E7%8E%8B%E5%85%B4%E7%A7%B0%E5%A4%96%E5%8D%96%E8%A1%8C%E4%B8%9A%E5%B7%B2%E8%B5%B0%E5%88%B0%E6%8B%90%E7%82%B9)
-1. [多地要求校园周边禁售槟榔](https://www.zhihu.com/search?q=%E5%A4%9A%E5%9C%B0%E8%A6%81%E6%B1%82%E6%A0%A1%E5%9B%AD%E5%91%A8%E8%BE%B9%E7%A6%81%E5%94%AE%E6%A7%9F%E6%A6%94)
-1. [国考多岗位无人报名](https://www.zhihu.com/search?q=%E5%9B%BD%E8%80%83%E5%A4%9A%E5%B2%97%E4%BD%8D%E6%97%A0%E4%BA%BA%E6%8A%A5%E5%90%8D)
+<!-- 最后更新时间 Fri Dec 04 2026 01:49:00 GMT+0800 (China Standard Time) -->
 1. [奈雪创始人夫妇被传资不抵税](https://www.zhihu.com/search?q=%E5%A5%88%E9%9B%AA%E5%88%9B%E5%A7%8B%E4%BA%BA%E5%A4%AB%E5%A6%87%E8%A2%AB%E4%BC%A0%E8%B5%84%E4%B8%8D%E6%8A%B5%E7%A8%8E)
-1. [杨毅硬刚篮协](https://www.zhihu.com/search?q=%E6%9D%A8%E6%AF%85%E7%A1%AC%E5%88%9A%E7%AF%AE%E5%8D%8F)
-1. [巴菲特每天喝5罐可乐](https://www.zhihu.com/search?q=%E5%B7%B4%E8%8F%B2%E7%89%B9%E6%AF%8F%E5%A4%A9%E5%96%9D5%E7%BD%90%E5%8F%AF%E4%B9%90)
-1. [曝红果短剧被约谈整改](https://www.zhihu.com/search?q=%E6%9B%9D%E7%BA%A2%E6%9E%9C%E7%9F%AD%E5%89%A7%E8%A2%AB%E7%BA%A6%E8%B0%88%E6%95%B4%E6%94%B9)
-1. [曝追觅业务停摆近两月](https://www.zhihu.com/search?q=%E6%9B%9D%E8%BF%BD%E8%A7%85%E4%B8%9A%E5%8A%A1%E5%81%9C%E6%91%86%E8%BF%91%E4%B8%A4%E6%9C%88)
 1. [贵州四川多地不雅地名改名](https://www.zhihu.com/search?q=%E8%B4%B5%E5%B7%9E%E5%9B%9B%E5%B7%9D%E5%A4%9A%E5%9C%B0%E4%B8%8D%E9%9B%85%E5%9C%B0%E5%90%8D%E6%94%B9%E5%90%8D)
-1. [DeepSeek开源昇腾推理代码](https://www.zhihu.com/search?q=DeepSeek%E5%BC%80%E6%BA%90%E6%98%87%E8%85%BE%E6%8E%A8%E7%90%86%E4%BB%A3%E7%A0%81)
-1. [大幅降低微短剧霸总重生等内容](https://www.zhihu.com/search?q=%E5%A4%A7%E5%B9%85%E9%99%8D%E4%BD%8E%E5%BE%AE%E7%9F%AD%E5%89%A7%E9%9C%B8%E6%80%BB%E9%87%8D%E7%94%9F%E7%AD%89%E5%86%85%E5%AE%B9)
+1. [张展硕400米自由泳破世界纪录](https://www.zhihu.com/search?q=%E5%BC%A0%E5%B1%95%E7%A1%95400%E7%B1%B3%E8%87%AA%E7%94%B1%E6%B3%B3%E7%A0%B4%E4%B8%96%E7%95%8C%E7%BA%AA%E5%BD%95)
+1. [巴菲特每天喝5罐可乐](https://www.zhihu.com/search?q=%E5%B7%B4%E8%8F%B2%E7%89%B9%E6%AF%8F%E5%A4%A9%E5%96%9D5%E7%BD%90%E5%8F%AF%E4%B9%90)
+1. [国务院批准成立中国特种化工集团](https://www.zhihu.com/search?q=%E5%9B%BD%E5%8A%A1%E9%99%A2%E6%89%B9%E5%87%86%E6%88%90%E7%AB%8B%E4%B8%AD%E5%9B%BD%E7%89%B9%E7%A7%8D%E5%8C%96%E5%B7%A5%E9%9B%86%E5%9B%A2)
+1. [GTA6被曝内含涉台错误标识](https://www.zhihu.com/search?q=GTA6%E8%A2%AB%E6%9B%9D%E5%86%85%E5%90%AB%E6%B6%89%E5%8F%B0%E9%94%99%E8%AF%AF%E6%A0%87%E8%AF%86)
+1. [曝红果短剧被约谈整改](https://www.zhihu.com/search?q=%E6%9B%9D%E7%BA%A2%E6%9E%9C%E7%9F%AD%E5%89%A7%E8%A2%AB%E7%BA%A6%E8%B0%88%E6%95%B4%E6%94%B9)
+1. [股神巴菲特去世](https://www.zhihu.com/search?q=%E8%82%A1%E7%A5%9E%E5%B7%B4%E8%8F%B2%E7%89%B9%E5%8E%BB%E4%B8%96)
+1. [华人团队协作尝试证哥德巴赫猜想](https://www.zhihu.com/search?q=%E5%8D%8E%E4%BA%BA%E5%9B%A2%E9%98%9F%E5%8D%8F%E4%BD%9C%E5%B0%9D%E8%AF%95%E8%AF%81%E5%93%A5%E5%BE%B7%E5%B7%B4%E8%B5%AB%E7%8C%9C%E6%83%B3)
+1. [曝多家槟榔企业暂停原果收购](https://www.zhihu.com/search?q=%E6%9B%9D%E5%A4%9A%E5%AE%B6%E6%A7%9F%E6%A6%94%E4%BC%81%E4%B8%9A%E6%9A%82%E5%81%9C%E5%8E%9F%E6%9E%9C%E6%94%B6%E8%B4%AD)
+1. [两办发文将探索延长义务教育年限](https://www.zhihu.com/search?q=%E4%B8%A4%E5%8A%9E%E5%8F%91%E6%96%87%E5%B0%86%E6%8E%A2%E7%B4%A2%E5%BB%B6%E9%95%BF%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E5%B9%B4%E9%99%90)
+1. [黄仁勋公开五页声明](https://www.zhihu.com/search?q=%E9%BB%84%E4%BB%81%E5%8B%8B%E5%85%AC%E5%BC%80%E4%BA%94%E9%A1%B5%E5%A3%B0%E6%98%8E)
 <!-- END -->
 
 按天的 Markdown 在 [archives](./archives)，机器可读的 JSON 在 [raw](./raw)。缺了哪些天写在 [archives/MISSING.md](./archives/MISSING.md)，目前大约 20 天，补不回来。
