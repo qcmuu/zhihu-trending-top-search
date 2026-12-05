@@ -1,11 +1,7 @@
 [
   {
-    "query": "媒体曝杨兰兰突然认罪",
-    "display_query": "媒体曝杨兰兰突然认罪"
-  },
-  {
-    "query": "金正恩逛天津提走一袋特产麻花",
-    "display_query": "金正恩逛天津提走一袋特产麻花"
+    "query": "福建隧道火灾致26死",
+    "display_query": "福建隧道火灾致26死"
   },
   {
     "query": "特斯拉FSD面向中国大陆开放",
@@ -20,28 +16,48 @@
     "display_query": "巴菲特每天喝5罐可乐"
   },
   {
-    "query": "比特币跌破5.3万美元",
-    "display_query": "比特币跌破5.3万美元"
-  },
-  {
     "query": "黄仁勋离职概率再飙升",
     "display_query": "黄仁勋离职概率再飙升"
-  },
-  {
-    "query": "美众议院将就永禁中国汽车投票",
-    "display_query": "美众议院将就永禁中国汽车投票"
-  },
-  {
-    "query": "小林制药毒保健品已致数百人死亡",
-    "display_query": "小林制药毒保健品已致数百人死亡"
   },
   {
     "query": "比特币跌破43000美元",
     "display_query": "比特币跌破43000美元"
   },
   {
+    "query": "VOGUE挂人编辑被停职",
+    "display_query": "VOGUE挂人编辑被停职"
+  },
+  {
+    "query": "小林制药毒保健品已致数百人死亡",
+    "display_query": "小林制药毒保健品已致数百人死亡"
+  },
+  {
+    "query": "比特币跌破5.3万美元",
+    "display_query": "比特币跌破5.3万美元"
+  },
+  {
+    "query": "MiniMax发布新模型M4",
+    "display_query": "MiniMax发布新模型M4"
+  },
+  {
     "query": "国务院批准成立中国特种化工集团",
     "display_query": "国务院批准成立中国特种化工集团"
+  },
+  {
+    "query": "6名师范生已签协议6人坚持入编",
+    "display_query": "6名师范生已签协议6人坚持入编"
+  },
+  {
+    "query": "媒体曝杨兰兰突然认罪",
+    "display_query": "媒体曝杨兰兰突然认罪"
+  },
+  {
+    "query": "金正恩逛天津提走一袋特产麻花",
+    "display_query": "金正恩逛天津提走一袋特产麻花"
+  },
+  {
+    "query": "美众议院将就永禁中国汽车投票",
+    "display_query": "美众议院将就永禁中国汽车投票"
   },
   {
     "query": "英伟达推迟提交财报",
@@ -50,9 +66,5 @@
   {
     "query": "美国 11 月非农就业报告公布",
     "display_query": "美国 11 月非农就业报告公布"
-  },
-  {
-    "query": "MiniMax发布新模型M4",
-    "display_query": "MiniMax发布新模型M4"
   }
 ]
