@@ -24,19 +24,19 @@ Hourly archive of Zhihu search trends since 2020-11-24. Browse any day, or searc
 ## 今日热搜
 
 <!-- BEGIN -->
-<!-- 最后更新时间 Wed Dec 30 2026 10:25:40 GMT+0800 (China Standard Time) -->
-1. [2027年手机国补正式退出](https://www.zhihu.com/search?q=2027%E5%B9%B4%E6%89%8B%E6%9C%BA%E5%9B%BD%E8%A1%A5%E6%AD%A3%E5%BC%8F%E9%80%80%E5%87%BA)
+<!-- 最后更新时间 Wed Dec 30 2026 18:18:16 GMT+0800 (China Standard Time) -->
 1. [南大碎尸案](https://www.zhihu.com/search?q=%E5%8D%97%E5%A4%A7%E7%A2%8E%E5%B0%B8%E6%A1%88)
 1. [鸿茅药酒案当事人谭秦东医生去世](https://www.zhihu.com/search?q=%E9%B8%BF%E8%8C%85%E8%8D%AF%E9%85%92%E6%A1%88%E5%BD%93%E4%BA%8B%E4%BA%BA%E8%B0%AD%E7%A7%A6%E4%B8%9C%E5%8C%BB%E7%94%9F%E5%8E%BB%E4%B8%96)
-1. [普京确认俄导弹飞入芬兰](https://www.zhihu.com/search?q=%E6%99%AE%E4%BA%AC%E7%A1%AE%E8%AE%A4%E4%BF%84%E5%AF%BC%E5%BC%B9%E9%A3%9E%E5%85%A5%E8%8A%AC%E5%85%B0)
-1. [特朗普称对古巴打击完全成功](https://www.zhihu.com/search?q=%E7%89%B9%E6%9C%97%E6%99%AE%E7%A7%B0%E5%AF%B9%E5%8F%A4%E5%B7%B4%E6%89%93%E5%87%BB%E5%AE%8C%E5%85%A8%E6%88%90%E5%8A%9F)
-1. [Shams曝勇士奇才大交易](https://www.zhihu.com/search?q=Shams%E6%9B%9D%E5%8B%87%E5%A3%AB%E5%A5%87%E6%89%8D%E5%A4%A7%E4%BA%A4%E6%98%93)
+1. [2027年手机国补正式退出](https://www.zhihu.com/search?q=2027%E5%B9%B4%E6%89%8B%E6%9C%BA%E5%9B%BD%E8%A1%A5%E6%AD%A3%E5%BC%8F%E9%80%80%E5%87%BA)
+1. [鸿茅药酒官网疑被黑](https://www.zhihu.com/search?q=%E9%B8%BF%E8%8C%85%E8%8D%AF%E9%85%92%E5%AE%98%E7%BD%91%E7%96%91%E8%A2%AB%E9%BB%91)
+1. [鸿茅药酒紧急下架多个线上产品](https://www.zhihu.com/search?q=%E9%B8%BF%E8%8C%85%E8%8D%AF%E9%85%92%E7%B4%A7%E6%80%A5%E4%B8%8B%E6%9E%B6%E5%A4%9A%E4%B8%AA%E7%BA%BF%E4%B8%8A%E4%BA%A7%E5%93%81)
 1. [AI公司创始人黄斌香港酒店坠亡](https://www.zhihu.com/search?q=AI%E5%85%AC%E5%8F%B8%E5%88%9B%E5%A7%8B%E4%BA%BA%E9%BB%84%E6%96%8C%E9%A6%99%E6%B8%AF%E9%85%92%E5%BA%97%E5%9D%A0%E4%BA%A1)
-1. [智界计时车海口马拉松赛道趴窝](https://www.zhihu.com/search?q=%E6%99%BA%E7%95%8C%E8%AE%A1%E6%97%B6%E8%BD%A6%E6%B5%B7%E5%8F%A3%E9%A9%AC%E6%8B%89%E6%9D%BE%E8%B5%9B%E9%81%93%E8%B6%B4%E7%AA%9D)
+1. [美团外卖淘宝闪购京东外卖被约谈](https://www.zhihu.com/search?q=%E7%BE%8E%E5%9B%A2%E5%A4%96%E5%8D%96%E6%B7%98%E5%AE%9D%E9%97%AA%E8%B4%AD%E4%BA%AC%E4%B8%9C%E5%A4%96%E5%8D%96%E8%A2%AB%E7%BA%A6%E8%B0%88)
+1. [特朗普称对古巴打击完全成功](https://www.zhihu.com/search?q=%E7%89%B9%E6%9C%97%E6%99%AE%E7%A7%B0%E5%AF%B9%E5%8F%A4%E5%B7%B4%E6%89%93%E5%87%BB%E5%AE%8C%E5%85%A8%E6%88%90%E5%8A%9F)
 1. [蒙古国79%国土遭白灾覆盖](https://www.zhihu.com/search?q=%E8%92%99%E5%8F%A4%E5%9B%BD79%25%E5%9B%BD%E5%9C%9F%E9%81%AD%E7%99%BD%E7%81%BE%E8%A6%86%E7%9B%96)
-1. [院士徐红星官宣落马](https://www.zhihu.com/search?q=%E9%99%A2%E5%A3%AB%E5%BE%90%E7%BA%A2%E6%98%9F%E5%AE%98%E5%AE%A3%E8%90%BD%E9%A9%AC)
+1. [谷歌两款AI模型代码被黑客窃取](https://www.zhihu.com/search?q=%E8%B0%B7%E6%AD%8C%E4%B8%A4%E6%AC%BEAI%E6%A8%A1%E5%9E%8B%E4%BB%A3%E7%A0%81%E8%A2%AB%E9%BB%91%E5%AE%A2%E7%AA%83%E5%8F%96)
+1. [未成年女生汤泉过夜遭陌生人爬床](https://www.zhihu.com/search?q=%E6%9C%AA%E6%88%90%E5%B9%B4%E5%A5%B3%E7%94%9F%E6%B1%A4%E6%B3%89%E8%BF%87%E5%A4%9C%E9%81%AD%E9%99%8C%E7%94%9F%E4%BA%BA%E7%88%AC%E5%BA%8A)
 1. [大黎曼猜想](https://www.zhihu.com/search?q=%E5%A4%A7%E9%BB%8E%E6%9B%BC%E7%8C%9C%E6%83%B3)
-1. [美将长鑫存储移出涉军企业名单](https://www.zhihu.com/search?q=%E7%BE%8E%E5%B0%86%E9%95%BF%E9%91%AB%E5%AD%98%E5%82%A8%E7%A7%BB%E5%87%BA%E6%B6%89%E5%86%9B%E4%BC%81%E4%B8%9A%E5%90%8D%E5%8D%95)
 <!-- END -->
 
 按天的 Markdown 在 [archives](./archives)，机器可读的 JSON 在 [raw](./raw)。缺了哪些天写在 [archives/MISSING.md](./archives/MISSING.md)，目前大约 20 天，补不回来。
