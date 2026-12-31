@@ -24,19 +24,19 @@ Hourly archive of Zhihu search trends since 2020-11-24. Browse any day, or searc
 ## 今日热搜
 
 <!-- BEGIN -->
-<!-- 最后更新时间 Thu Dec 31 2026 15:41:14 GMT+0800 (China Standard Time) -->
-1. [小米SU7碰撞测试博主获刑](https://www.zhihu.com/search?q=%E5%B0%8F%E7%B1%B3SU7%E7%A2%B0%E6%92%9E%E6%B5%8B%E8%AF%95%E5%8D%9A%E4%B8%BB%E8%8E%B7%E5%88%91)
+<!-- 最后更新时间 Thu Dec 31 2026 23:58:40 GMT+0800 (China Standard Time) -->
+1. [2027新年贺词](https://www.zhihu.com/search?q=2027%E6%96%B0%E5%B9%B4%E8%B4%BA%E8%AF%8D)
+1. [央视跨年晚会](https://www.zhihu.com/search?q=%E5%A4%AE%E8%A7%86%E8%B7%A8%E5%B9%B4%E6%99%9A%E4%BC%9A)
 1. [2027年手机国补正式退出](https://www.zhihu.com/search?q=2027%E5%B9%B4%E6%89%8B%E6%9C%BA%E5%9B%BD%E8%A1%A5%E6%AD%A3%E5%BC%8F%E9%80%80%E5%87%BA)
-1. [鸿茅药酒案当事人谭秦东医生去世](https://www.zhihu.com/search?q=%E9%B8%BF%E8%8C%85%E8%8D%AF%E9%85%92%E6%A1%88%E5%BD%93%E4%BA%8B%E4%BA%BA%E8%B0%AD%E7%A7%A6%E4%B8%9C%E5%8C%BB%E7%94%9F%E5%8E%BB%E4%B8%96)
-1. [美国打古巴为什么日元先崩了](https://www.zhihu.com/search?q=%E7%BE%8E%E5%9B%BD%E6%89%93%E5%8F%A4%E5%B7%B4%E4%B8%BA%E4%BB%80%E4%B9%88%E6%97%A5%E5%85%83%E5%85%88%E5%B4%A9%E4%BA%86)
-1. [港媒曝香港禁止尊界V800入境](https://www.zhihu.com/search?q=%E6%B8%AF%E5%AA%92%E6%9B%9D%E9%A6%99%E6%B8%AF%E7%A6%81%E6%AD%A2%E5%B0%8A%E7%95%8CV800%E5%85%A5%E5%A2%83)
-1. [大黎曼猜想](https://www.zhihu.com/search?q=%E5%A4%A7%E9%BB%8E%E6%9B%BC%E7%8C%9C%E6%83%B3)
-1. [外卖补贴十条落地](https://www.zhihu.com/search?q=%E5%A4%96%E5%8D%96%E8%A1%A5%E8%B4%B4%E5%8D%81%E6%9D%A1%E8%90%BD%E5%9C%B0)
-1. [鸿茅药酒被质疑违法使用豹骨](https://www.zhihu.com/search?q=%E9%B8%BF%E8%8C%85%E8%8D%AF%E9%85%92%E8%A2%AB%E8%B4%A8%E7%96%91%E8%BF%9D%E6%B3%95%E4%BD%BF%E7%94%A8%E8%B1%B9%E9%AA%A8)
+1. [警方回应网传南大碎尸案告破](https://www.zhihu.com/search?q=%E8%AD%A6%E6%96%B9%E5%9B%9E%E5%BA%94%E7%BD%91%E4%BC%A0%E5%8D%97%E5%A4%A7%E7%A2%8E%E5%B0%B8%E6%A1%88%E5%91%8A%E7%A0%B4)
+1. [多国提醒民众备现金](https://www.zhihu.com/search?q=%E5%A4%9A%E5%9B%BD%E6%8F%90%E9%86%92%E6%B0%91%E4%BC%97%E5%A4%87%E7%8E%B0%E9%87%91)
+1. [湖南卫视跨年晚会](https://www.zhihu.com/search?q=%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86%E8%B7%A8%E5%B9%B4%E6%99%9A%E4%BC%9A)
 1. [华为公开DUV六重曝光光刻专利](https://www.zhihu.com/search?q=%E5%8D%8E%E4%B8%BA%E5%85%AC%E5%BC%80DUV%E5%85%AD%E9%87%8D%E6%9B%9D%E5%85%89%E5%85%89%E5%88%BB%E4%B8%93%E5%88%A9)
-1. [黄晓明自曝曾因「闹太套」险轻生](https://www.zhihu.com/search?q=%E9%BB%84%E6%99%93%E6%98%8E%E8%87%AA%E6%9B%9D%E6%9B%BE%E5%9B%A0%E3%80%8C%E9%97%B9%E5%A4%AA%E5%A5%97%E3%80%8D%E9%99%A9%E8%BD%BB%E7%94%9F)
-1. [蒙古国79%国土遭白灾覆盖](https://www.zhihu.com/search?q=%E8%92%99%E5%8F%A4%E5%9B%BD79%25%E5%9B%BD%E5%9C%9F%E9%81%AD%E7%99%BD%E7%81%BE%E8%A6%86%E7%9B%96)
+1. [字节禁止员工从事有偿求职辅导](https://www.zhihu.com/search?q=%E5%AD%97%E8%8A%82%E7%A6%81%E6%AD%A2%E5%91%98%E5%B7%A5%E4%BB%8E%E4%BA%8B%E6%9C%89%E5%81%BF%E6%B1%82%E8%81%8C%E8%BE%85%E5%AF%BC)
 1. [DeepSeek刘胜与发表年终总结](https://www.zhihu.com/search?q=DeepSeek%E5%88%98%E8%83%9C%E4%B8%8E%E5%8F%91%E8%A1%A8%E5%B9%B4%E7%BB%88%E6%80%BB%E7%BB%93)
+1. [反诈老陈自曝辞职后亏损百万](https://www.zhihu.com/search?q=%E5%8F%8D%E8%AF%88%E8%80%81%E9%99%88%E8%87%AA%E6%9B%9D%E8%BE%9E%E8%81%8C%E5%90%8E%E4%BA%8F%E6%8D%9F%E7%99%BE%E4%B8%87)
+1. [姚顺雨被质疑论文造假](https://www.zhihu.com/search?q=%E5%A7%9A%E9%A1%BA%E9%9B%A8%E8%A2%AB%E8%B4%A8%E7%96%91%E8%AE%BA%E6%96%87%E9%80%A0%E5%81%87)
+1. [北大教授宣称攻克朗兰兹函子性](https://www.zhihu.com/search?q=%E5%8C%97%E5%A4%A7%E6%95%99%E6%8E%88%E5%AE%A3%E7%A7%B0%E6%94%BB%E5%85%8B%E6%9C%97%E5%85%B0%E5%85%B9%E5%87%BD%E5%AD%90%E6%80%A7)
 <!-- END -->
 
 按天的 Markdown 在 [archives](./archives)，机器可读的 JSON 在 [raw](./raw)。缺了哪些天写在 [archives/MISSING.md](./archives/MISSING.md)，目前大约 20 天，补不回来。
