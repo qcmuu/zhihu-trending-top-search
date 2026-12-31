@@ -24,18 +24,18 @@ Hourly archive of Zhihu search trends since 2020-11-24. Browse any day, or searc
 ## 今日热搜
 
 <!-- BEGIN -->
-<!-- 最后更新时间 Thu Dec 31 2026 02:16:08 GMT+0800 (China Standard Time) -->
-1. [2027年手机国补正式退出](https://www.zhihu.com/search?q=2027%E5%B9%B4%E6%89%8B%E6%9C%BA%E5%9B%BD%E8%A1%A5%E6%AD%A3%E5%BC%8F%E9%80%80%E5%87%BA)
+<!-- 最后更新时间 Thu Dec 31 2026 08:19:18 GMT+0800 (China Standard Time) -->
 1. [南大碎尸案](https://www.zhihu.com/search?q=%E5%8D%97%E5%A4%A7%E7%A2%8E%E5%B0%B8%E6%A1%88)
+1. [2027年手机国补正式退出](https://www.zhihu.com/search?q=2027%E5%B9%B4%E6%89%8B%E6%9C%BA%E5%9B%BD%E8%A1%A5%E6%AD%A3%E5%BC%8F%E9%80%80%E5%87%BA)
 1. [鸿茅药酒案当事人谭秦东医生去世](https://www.zhihu.com/search?q=%E9%B8%BF%E8%8C%85%E8%8D%AF%E9%85%92%E6%A1%88%E5%BD%93%E4%BA%8B%E4%BA%BA%E8%B0%AD%E7%A7%A6%E4%B8%9C%E5%8C%BB%E7%94%9F%E5%8E%BB%E4%B8%96)
-1. [未成年女生汤泉过夜遭陌生人爬床](https://www.zhihu.com/search?q=%E6%9C%AA%E6%88%90%E5%B9%B4%E5%A5%B3%E7%94%9F%E6%B1%A4%E6%B3%89%E8%BF%87%E5%A4%9C%E9%81%AD%E9%99%8C%E7%94%9F%E4%BA%BA%E7%88%AC%E5%BA%8A)
+1. [港媒曝香港禁止尊界V800入境](https://www.zhihu.com/search?q=%E6%B8%AF%E5%AA%92%E6%9B%9D%E9%A6%99%E6%B8%AF%E7%A6%81%E6%AD%A2%E5%B0%8A%E7%95%8CV800%E5%85%A5%E5%A2%83)
 1. [外卖补贴十条落地](https://www.zhihu.com/search?q=%E5%A4%96%E5%8D%96%E8%A1%A5%E8%B4%B4%E5%8D%81%E6%9D%A1%E8%90%BD%E5%9C%B0)
+1. [未成年女生汤泉过夜遭陌生人爬床](https://www.zhihu.com/search?q=%E6%9C%AA%E6%88%90%E5%B9%B4%E5%A5%B3%E7%94%9F%E6%B1%A4%E6%B3%89%E8%BF%87%E5%A4%9C%E9%81%AD%E9%99%8C%E7%94%9F%E4%BA%BA%E7%88%AC%E5%BA%8A)
 1. [鸿茅药酒官网疑被黑](https://www.zhihu.com/search?q=%E9%B8%BF%E8%8C%85%E8%8D%AF%E9%85%92%E5%AE%98%E7%BD%91%E7%96%91%E8%A2%AB%E9%BB%91)
-1. [班主任用戒尺打伤学生致其缝针](https://www.zhihu.com/search?q=%E7%8F%AD%E4%B8%BB%E4%BB%BB%E7%94%A8%E6%88%92%E5%B0%BA%E6%89%93%E4%BC%A4%E5%AD%A6%E7%94%9F%E8%87%B4%E5%85%B6%E7%BC%9D%E9%92%88)
 1. [彭博称中国AI正经历至暗时刻](https://www.zhihu.com/search?q=%E5%BD%AD%E5%8D%9A%E7%A7%B0%E4%B8%AD%E5%9B%BDAI%E6%AD%A3%E7%BB%8F%E5%8E%86%E8%87%B3%E6%9A%97%E6%97%B6%E5%88%BB)
-1. [冒充警察殴打少年案一审宣判](https://www.zhihu.com/search?q=%E5%86%92%E5%85%85%E8%AD%A6%E5%AF%9F%E6%AE%B4%E6%89%93%E5%B0%91%E5%B9%B4%E6%A1%88%E4%B8%80%E5%AE%A1%E5%AE%A3%E5%88%A4)
-1. [特朗普称对古巴打击完全成功](https://www.zhihu.com/search?q=%E7%89%B9%E6%9C%97%E6%99%AE%E7%A7%B0%E5%AF%B9%E5%8F%A4%E5%B7%B4%E6%89%93%E5%87%BB%E5%AE%8C%E5%85%A8%E6%88%90%E5%8A%9F)
+1. [孙怡回应与吴宜泽恋情](https://www.zhihu.com/search?q=%E5%AD%99%E6%80%A1%E5%9B%9E%E5%BA%94%E4%B8%8E%E5%90%B4%E5%AE%9C%E6%B3%BD%E6%81%8B%E6%83%85)
 1. [大黎曼猜想](https://www.zhihu.com/search?q=%E5%A4%A7%E9%BB%8E%E6%9B%BC%E7%8C%9C%E6%83%B3)
+1. [特朗普称对古巴打击完全成功](https://www.zhihu.com/search?q=%E7%89%B9%E6%9C%97%E6%99%AE%E7%A7%B0%E5%AF%B9%E5%8F%A4%E5%B7%B4%E6%89%93%E5%87%BB%E5%AE%8C%E5%85%A8%E6%88%90%E5%8A%9F)
 1. [蒙古国79%国土遭白灾覆盖](https://www.zhihu.com/search?q=%E8%92%99%E5%8F%A4%E5%9B%BD79%25%E5%9B%BD%E5%9C%9F%E9%81%AD%E7%99%BD%E7%81%BE%E8%A6%86%E7%9B%96)
 <!-- END -->
 
